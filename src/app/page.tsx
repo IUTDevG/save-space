@@ -1,11 +1,11 @@
-import { FeatureSection } from "@/components/section/feature";
-import { HeroSection } from "@/components/section/hero";
+import { FeatureSection } from "@/components/sections/feature";
+import { HeroSection } from "@/components/sections/hero";
 
-export default function Home() {
+export default function HomePage() {
   return (
-    <>
+    <div className="space-y-16 lg:space-y-24">
       <HeroSection />
       <FeatureSection />
-    </>
+    </div>
   );
 }
